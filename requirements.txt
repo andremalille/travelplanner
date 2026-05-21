@@ -1,0 +1,5 @@
+fastapi
+sqlachemy
+uvicorn
+httpx
+pydantic
